@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="./github-banner.png" width="100%" alt="Muhammad Talha GitHub Banner">
+</div>
 
 ## 🛠️ Tech Stack
 
