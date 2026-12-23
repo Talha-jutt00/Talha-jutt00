@@ -16,6 +16,46 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Task Queue Manager (FCFS)
+A Python-based CPU scheduling application that visualizes First Come First Serve scheduling with a graphical interface.
+
+**Technologies:** Python, Tkinter
+
+[View Repository](https://github.com/Talha-jutt00/-Task-Queue-Manager-FCFS)
+
+---
+
+### 2. SignSpeak AI
+An AI-based sign language recognition application designed to help translate hand signs into text and speech.
+
+**Technologies:** Python, AI, Computer Vision
+
+[Repository link coming soon]
+
+---
+
+### 3. JARVIS AI Assistant
+A desktop-based personal AI assistant with local AI integration, memory, and desktop automation.
+
+**Technologies:** Python, PySide6, Ollama
+
+[Repository link coming soon]
+
+---
+
+### 4. FERRADO
+A premium automotive website concept focused on modern web design and interactive experiences.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[Repository link coming soon]
+
+
 # Connect With Me
 
 
